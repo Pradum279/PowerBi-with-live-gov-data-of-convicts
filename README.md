@@ -40,17 +40,18 @@ This project was built as part of my data analytics portfolio to demonstrate my 
 This project is intended for learning, portfolio building, and showcasing Power BI skills for data analyst roles.
 
 
+Here are the strongest quantitative takeaways from the CSV. The age and literacy sections are separate views in the file, so I kept them separate rather than merging them into one total.
+
+The dataset spans 55 years (1968–2022) and contains 18 rows with 56 columns.
+Age analysis total: 556,953 records across 4 age bands. The largest cohort is 22 to 40 Years with 313,132 records, or 56.2% of the age table.
+Gender split is heavily male-skewed in every age band: male share ranges from 95.1% to 97.7%.
+Literacy analysis total: 560,092 records. Literate accounts for 356,764 records (63.7%), while Illiterate accounts for 203,328 records (36.3%).
+Peak years in the file cluster around 2014–2015 for multiple groups, while 2022 is lower than those historical highs across most segments.
+
+Here is a stronger ATS-friendly rewrite at the same word count:
 
 Convicts Analysis Dashboard — Power BI, Excel/CSV, DAX, Data Cleaning
 
-Built an interactive Power BI dashboard on Punjab government convict data, modelling 3 relational tables across 4 dimensions — year, gender, age group, and literacy level — with a KPI card, line trend, and 3 comparative visuals.
+Engineered a Power BI dashboard on Punjab government convict data, integrating 3 relational tables across 4 dimensions—55 years, gender, age group, and literacy level—with a KPI card, trend line, and 3 comparison visuals.
 
-Designed 2 dynamic slicers (year range, sex filter) and applied DAX measures to surface gender split, age distribution, and literacy-based patterns in a clean, single-page portfolio dashboard.
-
-
-this is the read me file content of that project :
-
-Analize the file attached and give me quantitative results
-
-
-rephrase it but keep the keep the same word count but add power word and quantitative numbers for resume ATS
+Built 2 dynamic slicers (year range, sex) and used DAX measures to deliver actionable gender split, age distribution, and literacy patterns in a clean single-page portfolio dashboard.
