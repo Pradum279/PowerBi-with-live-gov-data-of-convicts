@@ -46,3 +46,8 @@ Convicts Analysis Dashboard — Power BI, Excel/CSV, DAX, Data Cleaning
 Built an interactive Power BI dashboard on Punjab government convict data, modelling 3 relational tables across 4 dimensions — year, gender, age group, and literacy level — with a KPI card, line trend, and 3 comparative visuals.
 
 Designed 2 dynamic slicers (year range, sex filter) and applied DAX measures to surface gender split, age distribution, and literacy-based patterns in a clean, single-page portfolio dashboard.
+
+
+this is the read me file content of that project :
+
+Analize the file attached and give me quantitative results
