@@ -51,3 +51,6 @@ Designed 2 dynamic slicers (year range, sex filter) and applied DAX measures to 
 this is the read me file content of that project :
 
 Analize the file attached and give me quantitative results
+
+
+rephrase it but keep the keep the same word count but add power word and quantitative numbers for resume ATS
